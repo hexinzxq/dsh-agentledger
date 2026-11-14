@@ -119,3 +119,14 @@ CLI 不该为了生成一个摘要去 import FastAPI。
 - 顺手用自家 sloplint 扫了新页面：`clean: 0 tell(s) wairable, 0 failures`；contrast 全部 text/muted 对 ≥6.4:1，line 对 1.24–1.47 advisory（分隔线，非控件描边）。scaffold 时出现过一条 eyebrow（ALL-CAPS 加字距）teLL，已按自家建议改掉。
 - `state/current_week.json` 已指向 worktree-board（repo/local/remote/routine/status/last_iteration）。
 - 下一步三件事：worktree 与会话对上（活跃标记）、`wtree ls --watch` 终端刷新、落后远程时给出 fetch 提示（仍只读）。
+
+## 2026-11-14 周调研 + 换项目（worktree-board → diffbrief）
+
+- 第 0 步闸门：week_of=2026-11-07，到 2026-11-14 已 7 天 ≥ 6 → 换项目；worktree-board 不删，停在一周 31 个 commit 的状态继续存在。
+- 快照 `research/reports/2026-11-14.md`：48 条去重（trending-weekly 15 / daily 12 / HN 19 / lobsters 4 / github-search 仍 422）。头名 NVIDIA/auto-ontology 70.0，但它的最小闭环要 ontology + 模型调用，一周做不实；skills 类（mattpocock、addyosmani、anthropics、cloudflare）是内容仓库不是工具；入选 alibaba/open-code-review（67.5，当天 897★）。
+- 选定 alibaba/open-code-review：混合架构代码审查（Go 服务 + 确定性流水线 + LLM agent + 多语言规则库，5.1 万星）。选它的理由不是「复刻审查」，而是它恰好把「本地小工具」这一层让出来了：企业流水线要 key、要服务、要仓库级上下文，而一个人 push 之前只想要三秒钟的提醒。
+- 差异（写进新仓库 README）：diffbrief 只读自己未推的 diff，零依赖、离线、无 key、退出码即契约（0 干净 / 1 有 fail / 2 git 报错）。
+- 新仓库 https://github.com/hexinzxq/diffbrief ：`diff.py` 解析 unified diff（文件/hunk/行号）、`rules.py` 六条规则（secret-literal / debug-statement / large-deletion / tests-missing / todo-added / lockfile-churn）、`report.py` 一份 JSON 喂 CLI 与页面、`cli.py`（`--staged` / `--base` / `--json` / `--serve`）、stdlib `server.py` + 单页；25 个测试；CI 3.10/3.12 绿（run 43592965187）。
+- 自扫：页面过 sloplint `clean: 0 tells, 0 failures`；contrast 全部 text/muted ≥6.03:1，line 1.49:1 advisory。
+- `state/current_week.json` 已指向 diffbrief（repo/local/remote/routine/status/daily_target）。
+- 下一步三件事：`--exclude GLOB` 跳过 vendored/生成文件；`--install-hook` 一键装 pre-push；更多语言的行级规则（注释掉的代码块、`except: pass`）。

@@ -1,0 +1,724 @@
+{
+  "date": "2026-11-14",
+  "meta": {
+    "fetched_at": "2026-11-14T20:00:06.279465+08:00",
+    "sources": {
+      "github-trending-weekly": {
+        "ok": true,
+        "count": 15
+      },
+      "github-trending-daily": {
+        "ok": true,
+        "count": 12
+      },
+      "hackernews": {
+        "ok": true,
+        "count": 19
+      },
+      "lobsters": {
+        "ok": true,
+        "count": 4
+      },
+      "github-search": {
+        "ok": true,
+        "count": 0
+      }
+    }
+  },
+  "items": [
+    {
+      "source": "github-trending-weekly",
+      "repo": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "desc": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 4108,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "fcf6e0456625",
+      "score": 70.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "desc": "Browser automation CLI for AI agents",
+      "lang": "Rust",
+      "stars": 0,
+      "gained": 4360,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "dbaf6cfbe890",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars": 0,
+      "gained": 7599,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "6ef6a81d18c4",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "desc": "Production-grade engineering skills for AI coding agents.",
+      "lang": "JavaScript",
+      "stars": 0,
+      "gained": 3502,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "35dedba68491",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "desc": "Computer use CLI for AI agents",
+      "lang": "Rust",
+      "stars": 0,
+      "gained": 5408,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "70906deb1721",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "lang": "Go",
+      "stars": 0,
+      "gained": 897,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "33046d59692e",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 673,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "2a9517b9c21e",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "desc": "Open-source plugin for designing and reviewing software with agents",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 5560,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "d72a763a08fc",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 3778,
+      "sources": [
+        "github-trending-daily",
+        "github-trending-weekly"
+      ],
+      "key": "490ce6f0ccb9",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "lobehub/lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "desc": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 1126,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "2bb41f941586",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 412,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "5b00db193c58",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "desc": "Public repository for Agent Skills",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 6169,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "4cb2062a8a94",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "lang": "JavaScript",
+      "stars": 0,
+      "gained": 8829,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "17360b8081a4",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "desc": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 1731,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "69168c0e5ca1",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "desc": "Keep your coding agent up to date with the latest web best practices",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 1225,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "227260bf9968",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "openai/codex-security",
+      "url": "https://github.com/openai/codex-security",
+      "desc": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 599,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "65f6d9f3ec75",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 556,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "e3f638508a1c",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "tailscale/tailcat",
+      "url": "https://github.com/tailscale/tailcat",
+      "desc": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+      "lang": "Go",
+      "stars": 0,
+      "gained": 490,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "d2c63a3b63af",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "Likely7/Veyra-NRVideo",
+      "url": "https://github.com/Likely7/Veyra-NRVideo",
+      "desc": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
+      "lang": "C++",
+      "stars": 0,
+      "gained": 423,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "dfabdeb5f3bd",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "desc": "Hunt down social media accounts by username across social networks",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 13364,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "2cd277ce8487",
+      "score": 60.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "desc": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 7763,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "da6d58510fe1",
+      "score": 60.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "google-deepmind/mujoco",
+      "url": "https://github.com/google-deepmind/mujoco",
+      "desc": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+      "lang": "C++",
+      "stars": 0,
+      "gained": 1764,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "668010e3bdb0",
+      "score": 60.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "zed-industries/zed",
+      "url": "https://github.com/zed-industries/zed",
+      "desc": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+      "lang": "Rust",
+      "stars": 0,
+      "gained": 2117,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "f6a54558a021",
+      "score": 60.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure",
+      "desc": "The personal finance app for everyone (by everyone)",
+      "lang": "Ruby",
+      "stars": 0,
+      "gained": 659,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "128f00ecf8b1",
+      "score": 60.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "desc": "A fancy self-hosted monitoring tool",
+      "lang": "JavaScript",
+      "stars": 0,
+      "gained": 432,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "ace6bac556d0",
+      "score": 60.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "block/buzz",
+      "url": "https://github.com/block/buzz",
+      "desc": "A hive mind communication platform",
+      "lang": "Rust",
+      "stars": 0,
+      "gained": 275,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "c732f3523829",
+      "score": 60.0
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://news.ycombinator.com/item?id=50494696",
+      "title": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
+      "desc": "Specifically, what are the most useful, concrete skills to learn as an individual to take economic advantage of the advances in LLMs, agents and associated new technological capabilities?What is accessible to learn just from the internet and experimentation, without a degree program, assuming a preexisting moderately technical background? The clearer and more specific (eg. “Learn how-to x with y”)",
+      "points": 46,
+      "comments": 38,
+      "hn_id": 50494696,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "eb3cea87b242",
+      "score": 43.0
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
+      "title": "Jensen Huang resigns",
+      "desc": "https:&#x2F;&#x2F;nvidianews.nvidia.com&#x2F;news&#x2F;nvidia-announces-ceo-tran...https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;retail-consumer&#x2F;nvidia-ceo-..., https:&#x2F;&#x2F;www.reuters.com&#x2F;live&#x2F;nvidia-live-board-meets-fate-ce...https:&#x2F;&#x2F;www.nytimes.com&#x2F;live&#x2F;2026&#x2F;11&#x2F;12&#x2F;business&#x2F;nvidia-jens...",
+      "points": 4026,
+      "comments": 3435,
+      "hn_id": 50467087,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "195a58014f38",
+      "score": 37.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://isometricsf.com/",
+      "title": "Show HN: Isometric SF – A pixel-art map of the SF Bay Area",
+      "desc": "Technical Write-up: https:&#x2F;&#x2F;www.justinchavez.com&#x2F;blog&#x2F;isometric-sf-how&#x2F;Hi HN! Showcasing this fun project. I took 1300 square miles of the SF Bay Area from Google Photorealistic 3D Tiles and transformed them into a cohesive pixel map. It&#x27;s really fun to explore and stumble upon various famous landmarks like Apple Park, Palace of Fine Arts, or UC Berkeley.The technical",
+      "points": 216,
+      "comments": 70,
+      "hn_id": 50487228,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "3877fe03d14b",
+      "score": 35.0
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://status.claude.com/incidents/nn11wk485zfn",
+      "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+      "desc": "",
+      "points": 488,
+      "comments": 384,
+      "hn_id": 50481187,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "d40417cf3664",
+      "score": 35.0
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://claude.com/resources/articles/projects-redesigned",
+      "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
+      "desc": "",
+      "points": 89,
+      "comments": 85,
+      "hn_id": 50492141,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "d03ffa90a0df",
+      "score": 35.0
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+      "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+      "desc": "",
+      "points": 656,
+      "comments": 384,
+      "hn_id": 50493251,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "ceff632aeaf0",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+      "title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
+      "desc": "",
+      "points": 320,
+      "comments": 418,
+      "hn_id": 50484658,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "681273eb9407",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://orcasairband.com/",
+      "title": "Live airband on all frequencies from KORS. Victoria, CA also ground stopped",
+      "desc": "",
+      "points": 270,
+      "comments": 63,
+      "hn_id": 50490593,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "fda7da83f3a4",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://scottjg.com/posts/2026-11-11-reverse-engineering-my-coway-air-purifier-to-ditch-the-cloud/",
+      "title": "Reverse engineering my Coway air purifier to ditch the cloud",
+      "desc": "",
+      "points": 763,
+      "comments": 214,
+      "hn_id": 50474959,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "ff8ba1826806",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://discourse.haskell.org/t/a-technical-vision-for-the-haskell-ecosystem/15078",
+      "title": "A technical vision for the Haskell ecosystem",
+      "desc": "",
+      "points": 211,
+      "comments": 126,
+      "hn_id": 50484235,
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "key": "824481a161c6",
+      "gained": 0,
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://twitter.com/flightradar24/status/2121347654714077605",
+      "title": "All US airports are currently ground stopped",
+      "desc": "",
+      "points": 202,
+      "comments": 40,
+      "hn_id": 50489652,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "1cb94577576a",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://claude.com/resources/articles/claude-meetings",
+      "title": "Claude Meetings",
+      "desc": "",
+      "points": 100,
+      "comments": 77,
+      "hn_id": 50491097,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "ddaff9f56725",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
+      "title": "AI is destroying the trust between writers and readers",
+      "desc": "",
+      "points": 344,
+      "comments": 210,
+      "hn_id": 50481870,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "5a94a143eec0",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
+      "title": "OpenAI disbands its robotics team as its general models start running robots",
+      "desc": "",
+      "points": 168,
+      "comments": 71,
+      "hn_id": 50487184,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "21214198f0ec",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-decider",
+      "title": "Perplexity Decider v1.3: Training, eval, and use cases",
+      "desc": "",
+      "points": 133,
+      "comments": 23,
+      "hn_id": 50488464,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "429cea33a9fc",
+      "score": 31.7
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://github.com/0xdeadf1sh/T1DMAI",
+      "title": "Show HN: I have trained 15 blood glucose forecasting models on my own data",
+      "desc": "",
+      "points": 42,
+      "comments": 19,
+      "hn_id": 50444761,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "f75b4d2d7760",
+      "score": 26.1
+    },
+    {
+      "source": "lobsters",
+      "repo": "",
+      "url": "https://alistair.sh/thenables",
+      "title": "Fixing a WebKit bug to see if promises are made of train tracks",
+      "desc": "",
+      "points": 18,
+      "comments": 2,
+      "sources": [
+        "lobsters"
+      ],
+      "key": "1c986ca77013",
+      "score": 7.3
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/",
+      "title": "End‑to‑End 4‑Bit Training",
+      "desc": "",
+      "points": 14,
+      "comments": 0,
+      "hn_id": 50490618,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "448665d7376f",
+      "score": 4.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
+      "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
+      "desc": "",
+      "points": 396,
+      "comments": 101,
+      "hn_id": 50486748,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "fca2b3d26517",
+      "score": 0.0
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://entropicdrift.com/blog/mkdocs-drift-automation/",
+      "title": "Transforming Ripgrep's Documentation with AI Automation and MkDocs",
+      "desc": "",
+      "points": 4,
+      "comments": 0,
+      "hn_id": 50494244,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "4a43b6c1b2c0",
+      "score": 0.0
+    },
+    {
+      "source": "lobsters",
+      "repo": "",
+      "url": "https://arxiv.org/abs/2605.29713",
+      "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+      "desc": "",
+      "points": 4,
+      "comments": 0,
+      "sources": [
+        "lobsters"
+      ],
+      "key": "4e946e73eee4",
+      "score": 0.0
+    },
+    {
+      "source": "lobsters",
+      "repo": "",
+      "url": "https://alexwang.ai/posts/associative-memory/",
+      "title": "You could have invented transformers from memory",
+      "desc": "",
+      "points": 2,
+      "comments": 0,
+      "sources": [
+        "lobsters"
+      ],
+      "key": "90b929133cf8",
+      "score": 0.0
+    }
+  ]
+}

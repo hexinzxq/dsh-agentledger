@@ -84,10 +84,9 @@
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-11-14",
       "best_score": 67.5,
       "sources": [
-        "github-trending-daily",
         "github-trending-weekly"
       ]
     },
@@ -125,10 +124,10 @@
       "repo": "cloudflare/security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-11-14",
       "best_score": 62.5,
       "sources": [
-        "github-trending-daily"
+        "github-trending-weekly"
       ]
     },
     "1e49a71d3f4c": {
@@ -165,10 +164,9 @@
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-11-14",
       "best_score": 62.5,
       "sources": [
-        "github-trending-daily",
         "github-trending-weekly"
       ]
     },
@@ -216,10 +214,9 @@
       "repo": "milind-soni/OpenMausBot",
       "url": "https://github.com/milind-soni/OpenMausBot",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-11-14",
       "best_score": 60.0,
       "sources": [
-        "github-trending-daily",
         "github-trending-weekly"
       ]
     },
@@ -678,10 +675,9 @@
       "repo": "vercel-labs/agent-browser",
       "url": "https://github.com/vercel-labs/agent-browser",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-11-14",
       "best_score": 67.5,
       "sources": [
-        "github-trending-daily",
         "github-trending-weekly"
       ]
     },
@@ -769,10 +765,10 @@
       "repo": "sherlock-project/sherlock",
       "url": "https://github.com/sherlock-project/sherlock",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-11-14",
       "best_score": 60.0,
       "sources": [
-        "github-trending-daily"
+        "github-trending-weekly"
       ]
     },
     "dc9799a8f525": {
@@ -789,10 +785,10 @@
       "repo": "zed-industries/zed",
       "url": "https://github.com/zed-industries/zed",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-11-14",
       "best_score": 60.0,
       "sources": [
-        "github-trending-daily"
+        "github-trending-weekly"
       ]
     },
     "7a326e4e59c7": {
@@ -995,6 +991,418 @@
       "sources": [
         "hackernews"
       ]
+    },
+    "fcf6e0456625": {
+      "repo": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 70.0,
+      "sources": [
+        "github-trending-weekly"
+      ]
+    },
+    "35dedba68491": {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 67.5,
+      "sources": [
+        "github-trending-weekly"
+      ]
+    },
+    "70906deb1721": {
+      "repo": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 67.5,
+      "sources": [
+        "github-trending-weekly"
+      ]
+    },
+    "33046d59692e": {
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 67.5,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "2a9517b9c21e": {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 67.5,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "d72a763a08fc": {
+      "repo": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 65.0,
+      "sources": [
+        "github-trending-weekly"
+      ]
+    },
+    "490ce6f0ccb9": {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 65.0,
+      "sources": [
+        "github-trending-daily",
+        "github-trending-weekly"
+      ]
+    },
+    "2bb41f941586": {
+      "repo": "lobehub/lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 65.0,
+      "sources": [
+        "github-trending-weekly"
+      ]
+    },
+    "5b00db193c58": {
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 65.0,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "69168c0e5ca1": {
+      "repo": "anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 62.5,
+      "sources": [
+        "github-trending-weekly"
+      ]
+    },
+    "227260bf9968": {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 62.5,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "65f6d9f3ec75": {
+      "repo": "openai/codex-security",
+      "url": "https://github.com/openai/codex-security",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 62.5,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "e3f638508a1c": {
+      "repo": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 62.5,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "d2c63a3b63af": {
+      "repo": "tailscale/tailcat",
+      "url": "https://github.com/tailscale/tailcat",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 62.5,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "dfabdeb5f3bd": {
+      "repo": "Likely7/Veyra-NRVideo",
+      "url": "https://github.com/Likely7/Veyra-NRVideo",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 62.5,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "668010e3bdb0": {
+      "repo": "google-deepmind/mujoco",
+      "url": "https://github.com/google-deepmind/mujoco",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 60.0,
+      "sources": [
+        "github-trending-weekly"
+      ]
+    },
+    "128f00ecf8b1": {
+      "repo": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 60.0,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "ace6bac556d0": {
+      "repo": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 60.0,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "c732f3523829": {
+      "repo": "block/buzz",
+      "url": "https://github.com/block/buzz",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 60.0,
+      "sources": [
+        "github-trending-daily"
+      ]
+    },
+    "eb3cea87b242": {
+      "repo": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
+      "url": "https://news.ycombinator.com/item?id=50494696",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 43.0,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "195a58014f38": {
+      "repo": "Jensen Huang resigns",
+      "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 37.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "3877fe03d14b": {
+      "repo": "Show HN: Isometric SF – A pixel-art map of the SF Bay Area",
+      "url": "https://isometricsf.com/",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 35.0,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "d40417cf3664": {
+      "repo": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+      "url": "https://status.claude.com/incidents/nn11wk485zfn",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 35.0,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "d03ffa90a0df": {
+      "repo": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
+      "url": "https://claude.com/resources/articles/projects-redesigned",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 35.0,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "ceff632aeaf0": {
+      "repo": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+      "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "681273eb9407": {
+      "repo": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
+      "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "fda7da83f3a4": {
+      "repo": "Live airband on all frequencies from KORS. Victoria, CA also ground stopped",
+      "url": "https://orcasairband.com/",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "ff8ba1826806": {
+      "repo": "Reverse engineering my Coway air purifier to ditch the cloud",
+      "url": "https://scottjg.com/posts/2026-11-11-reverse-engineering-my-coway-air-purifier-to-ditch-the-cloud/",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "824481a161c6": {
+      "repo": "A technical vision for the Haskell ecosystem",
+      "url": "https://discourse.haskell.org/t/a-technical-vision-for-the-haskell-ecosystem/15078",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ]
+    },
+    "1cb94577576a": {
+      "repo": "All US airports are currently ground stopped",
+      "url": "https://twitter.com/flightradar24/status/2121347654714077605",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "ddaff9f56725": {
+      "repo": "Claude Meetings",
+      "url": "https://claude.com/resources/articles/claude-meetings",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "5a94a143eec0": {
+      "repo": "AI is destroying the trust between writers and readers",
+      "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "21214198f0ec": {
+      "repo": "OpenAI disbands its robotics team as its general models start running robots",
+      "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "429cea33a9fc": {
+      "repo": "Perplexity Decider v1.3: Training, eval, and use cases",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-decider",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 31.7,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "f75b4d2d7760": {
+      "repo": "Show HN: I have trained 15 blood glucose forecasting models on my own data",
+      "url": "https://github.com/0xdeadf1sh/T1DMAI",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 26.1,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "1c986ca77013": {
+      "repo": "Fixing a WebKit bug to see if promises are made of train tracks",
+      "url": "https://alistair.sh/thenables",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 7.3,
+      "sources": [
+        "lobsters"
+      ]
+    },
+    "448665d7376f": {
+      "repo": "End‑to‑End 4‑Bit Training",
+      "url": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 4.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "fca2b3d26517": {
+      "repo": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
+      "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 0,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "4a43b6c1b2c0": {
+      "repo": "Transforming Ripgrep's Documentation with AI Automation and MkDocs",
+      "url": "https://entropicdrift.com/blog/mkdocs-drift-automation/",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 0,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "4e946e73eee4": {
+      "repo": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+      "url": "https://arxiv.org/abs/2605.29713",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 0,
+      "sources": [
+        "lobsters"
+      ]
+    },
+    "90b929133cf8": {
+      "repo": "You could have invented transformers from memory",
+      "url": "https://alexwang.ai/posts/associative-memory/",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "best_score": 0,
+      "sources": [
+        "lobsters"
+      ]
     }
   },
   "picks": [
@@ -1009,6 +1417,12 @@
       "repo": "max-sixty/worktrunk",
       "url": "https://github.com/max-sixty/worktrunk",
       "angle": "面向本机多会话 agent 的 worktree 看板：worktree=会话，网页看分支/未提交改动/落后远程，CLI 给会话分配干净 worktree；worktrunk 只管 git 本身，我们加一块人看的板和会话状态"
+    },
+    {
+      "date": "2026-11-14",
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "angle": "只看你还没推上去的那几个 commit：本地、零依赖、离线跑。正则规则抓「疑似密钥 / 调试残留 / 大块删除 / 改了代码没改测试 / lockfile 抖动 / 把 TODO 塞进 diff」，给行级提示 + 一个本地网页明细。open-code-review 是企业级 Go 服务 + LLM agent + 多语言规则库，我们做一个人在自己机器上 push 之前顺手跑一次的小工具：不需要 key、不上传代码、不联网"
     }
   ]
 }
