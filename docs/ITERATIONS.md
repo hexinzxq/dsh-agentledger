@@ -130,3 +130,9 @@ CLI 不该为了生成一个摘要去 import FastAPI。
 - 自扫：页面过 sloplint `clean: 0 tells, 0 failures`；contrast 全部 text/muted ≥6.03:1，line 1.49:1 advisory。
 - `state/current_week.json` 已指向 diffbrief（repo/local/remote/routine/status/daily_target）。
 - 下一步三件事：`--exclude GLOB` 跳过 vendored/生成文件；`--install-hook` 一键装 pre-push；更多语言的行级规则（注释掉的代码块、`except: pass`）。
+
+## 2026-11-21 周调研 + 换项目 → tracesum
+
+- `lab.py research`：trending weekly 13 / daily 16 / HN 25 / lobsters 2（github search 仍 422），报告 `research/reports/2026-11-21.md`。头名多为 skills/内容仓库（google-labs-code/stitch-skills 70.0、kajisho5/ffmpeg-skill 70.0），不可做；`dream-num/univer` 是整套表格引擎、体量太大；`ChromeDevTools/chrome-devtools-mcp` 67.5 是「把 DevTools 交给 agent」。
+- 决定：对着 chrome-devtools-mcp 做一个**离线只读**的小工具 `tracesum`——不吃浏览器、不连页面、不联网，只解析已导出的 Chrome performance trace，回答「多长、主线程忙多久、script/style/layout/paint 各多少、哪些任务 >50ms」。理由：真实需求（同事发来 120MB profile 时先判断值不值得打开 DevTools）、体量可控（stdlib + 一个页面）、与上周 diffbrief 不撞型。
+- 上周项目 diffbrief 保留继续长（31 commit 状态），本周日更窗口按 `state/current_week.json` 推 tracesum。
