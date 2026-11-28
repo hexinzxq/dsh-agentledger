@@ -136,3 +136,10 @@ CLI 不该为了生成一个摘要去 import FastAPI。
 - `lab.py research`：trending weekly 13 / daily 16 / HN 25 / lobsters 2（github search 仍 422），报告 `research/reports/2026-11-21.md`。头名多为 skills/内容仓库（google-labs-code/stitch-skills 70.0、kajisho5/ffmpeg-skill 70.0），不可做；`dream-num/univer` 是整套表格引擎、体量太大；`ChromeDevTools/chrome-devtools-mcp` 67.5 是「把 DevTools 交给 agent」。
 - 决定：对着 chrome-devtools-mcp 做一个**离线只读**的小工具 `tracesum`——不吃浏览器、不连页面、不联网，只解析已导出的 Chrome performance trace，回答「多长、主线程忙多久、script/style/layout/paint 各多少、哪些任务 >50ms」。理由：真实需求（同事发来 120MB profile 时先判断值不值得打开 DevTools）、体量可控（stdlib + 一个页面）、与上周 diffbrief 不撞型。
 - 上周项目 diffbrief 保留继续长（31 commit 状态），本周日更窗口按 `state/current_week.json` 推 tracesum。
+
+## 2026-11-28 周调研 + 换项目：tracesum → planbrief
+
+- 调研：`python3 scripts/lab.py research` → `research/reports/2026-11-28.md`（51 条；trending weekly 15 / daily 16 / HN 17 / lobsters 7，github search 仍 422）。头名 `google-labs-code/stitch-skills` 70.0 与 `kajisho5/ffmpeg-skill` 70.0 都是「技能/内容仓库」，做不出工程体；`alibaba/open-code-review`、`ChromeDevTools/chrome-devtools-mcp` 本周已做过，跳过。
+- 选定 **backnotprop/plannotator**（65.0，15.5k★，TypeScript）：它的定位是把计划、代码、团队讨论装进一个跟 agent 联动的工作区；我们还做不到（也不该一周做）那个体量，只做其中一小段——**agent 动手前，把 plan.md 逐段留意见、收成一段反馈**。
+- `lab.py pick --repo backnotprop/plannotator --angle "…只做「审一份计划」这一件事"`；新仓库 https://github.com/hexinzxq/planbrief ，`f86f427`… 不对，是 scaffold commit `f86f427` 之外的：见仓库实际提交；CI run 46142774425 绿。
+- `state/current_week.json` 指向 planbrief（repo/local/remote/routine/daily_target=5）。tracesum 保留（57→60 测试、停在 `ae348ee`），不删。

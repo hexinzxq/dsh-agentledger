@@ -1,0 +1,767 @@
+{
+  "date": "2026-11-28",
+  "meta": {
+    "fetched_at": "2026-11-28T20:00:07.227444+08:00",
+    "sources": {
+      "github-trending-weekly": {
+        "ok": true,
+        "count": 15
+      },
+      "github-trending-daily": {
+        "ok": true,
+        "count": 16
+      },
+      "hackernews": {
+        "ok": true,
+        "count": 17
+      },
+      "lobsters": {
+        "ok": true,
+        "count": 7
+      },
+      "github-search": {
+        "ok": true,
+        "count": 0
+      }
+    }
+  },
+  "items": [
+    {
+      "source": "github-trending-weekly",
+      "repo": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 2616,
+      "sources": [
+        "github-trending-daily",
+        "github-trending-weekly"
+      ],
+      "key": "7e24061ab465",
+      "score": 70.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 3169,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "0c9aa7780e0a",
+      "score": 70.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "lang": "Go",
+      "stars": 0,
+      "gained": 2335,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "33046d59692e",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 1150,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "2a9517b9c21e",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "dream-num/univer",
+      "url": "https://github.com/dream-num/univer",
+      "desc": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 1280,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "a13102cc5cde",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "lang": "HTML",
+      "stars": 0,
+      "gained": 499,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "41ea088f2df6",
+      "score": 67.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 1596,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "5b00db193c58",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 5072,
+      "sources": [
+        "github-trending-daily",
+        "github-trending-weekly"
+      ],
+      "key": "ce334b6655c3",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 1185,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "d40355011742",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 391,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "e3acf9ef67ea",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 717,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "9c1a78a9030d",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 517,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "b1c879a94d93",
+      "score": 65.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "desc": "Keep your coding agent up to date with the latest web best practices",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 2008,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "227260bf9968",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 1424,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "3329deec6f05",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 1332,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "e3f638508a1c",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "desc": "An open source design system that's fully customizable and agent ready",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 2306,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "7a326e4e59c7",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "lang": "Shell",
+      "stars": 0,
+      "gained": 950,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "ebd40ce83ea2",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 1372,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "8f8b4d6763f4",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "stars": 0,
+      "gained": 809,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "1e49a71d3f4c",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 561,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "c427889b4571",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "desc": "The open-source agent for CI/CD reliability.",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 270,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "87ae8ae91a89",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 495,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "c67d0b7a7f7e",
+      "score": 62.5
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "pookjw/HermesEnabler",
+      "url": "https://github.com/pookjw/HermesEnabler",
+      "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "lang": "Objective-C",
+      "stars": 0,
+      "gained": 296,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "0c1931015eaf",
+      "score": 60.0
+    },
+    {
+      "source": "github-trending-weekly",
+      "repo": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure",
+      "desc": "The personal finance app for everyone (by everyone)",
+      "lang": "Ruby",
+      "stars": 0,
+      "gained": 1375,
+      "sources": [
+        "github-trending-weekly"
+      ],
+      "key": "128f00ecf8b1",
+      "score": 60.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "desc": "The only downloader you need. 下载器的集大成者。",
+      "lang": "Python",
+      "stars": 0,
+      "gained": 664,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "c290958bdbf6",
+      "score": 60.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "lang": "TypeScript",
+      "stars": 0,
+      "gained": 214,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "07a8bcfbd9b9",
+      "score": 53.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://bouncemarket.minhanhday.com/",
+      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+      "desc": "a ball will fall. trade on where it lands.I made this game! Some technical details:The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.There&#x",
+      "points": 384,
+      "comments": 129,
+      "hn_id": 50667726,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "499e7279d477",
+      "score": 37.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://hnpredictions.com/",
+      "title": "Show HN: Analysis of Hacker News predictions since 2008",
+      "desc": "I&#x27;ve always been curious about market and technology predictions so I made HN Predictions.I made it (prompted) in Antigravity using Gemini 4 Neon (High) orchestrator, and it took about 4 to 6 hours. Everything is hosted on Google Cloud and uses Vertex API and various Gemini models (still experimenting and comparing costs vs effectiveness) to analyze and summarize texts. I primarily have it lo",
+      "points": 100,
+      "comments": 77,
+      "hn_id": 50633531,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "6814e964dd68",
+      "score": 37.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://dragdropmath.com/",
+      "title": "Show HN: DragDropMath – Learn math by feel",
+      "desc": "Hi HN!I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own &#x27;physics&#x27;, which makes the wrong moves impossible and the right ones obvious.So I created DragDropMath, where you can learn how to simplify mathematical expressions and how to solve equa",
+      "points": 149,
+      "comments": 40,
+      "hn_id": 50669673,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "8dba89f4b18b",
+      "score": 37.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "desc": "",
+      "points": 182,
+      "comments": 133,
+      "hn_id": 50673521,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "61168f7dba34",
+      "score": 35.0
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "desc": "The official NGINX Open Source repository.",
+      "lang": "C",
+      "stars": 0,
+      "gained": 131,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "1304abc57f29",
+      "score": 32.8
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "lang": "C++",
+      "stars": 0,
+      "gained": 111,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "5d345dc20851",
+      "score": 32.8
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "desc": "",
+      "points": 460,
+      "comments": 289,
+      "hn_id": 50643158,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "95692f6294d9",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://sessiongraph.ai/",
+      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "desc": "",
+      "points": 67,
+      "comments": 27,
+      "hn_id": 50671651,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "5e37abf8f45e",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://github.com/skeeto/prospero",
+      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "desc": "",
+      "points": 79,
+      "comments": 33,
+      "hn_id": 50671275,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "44e584d73113",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "title": "Claude sabotaging ML research tasks?",
+      "desc": "",
+      "points": 720,
+      "comments": 318,
+      "hn_id": 50664325,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "73d69fd6d8ad",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+      "title": "\"What's Claude's fursona?\" and other questions",
+      "desc": "",
+      "points": 203,
+      "comments": 193,
+      "hn_id": 50662933,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "dd57d49e5746",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://shellzine.net/cyberpunk-television/",
+      "title": "Cyberpunk Television Shows",
+      "desc": "",
+      "points": 117,
+      "comments": 101,
+      "hn_id": 50644213,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "906ccc2e21c9",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "title": "AI made self-hosting fun again",
+      "desc": "",
+      "points": 1121,
+      "comments": 523,
+      "hn_id": 50660180,
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "key": "b39aca2571fd",
+      "gained": 0,
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://construct22.com/",
+      "title": "Group chat where your AI talks behind your back",
+      "desc": "",
+      "points": 711,
+      "comments": 291,
+      "hn_id": 50663595,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "9d34331f00b3",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "title": "US Air Force's cloud computing platform hacked",
+      "desc": "",
+      "points": 346,
+      "comments": 212,
+      "hn_id": 50666375,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "6a3a1d56f294",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
+      "title": "The need for a formally verifiable mainstream programming language",
+      "desc": "",
+      "points": 333,
+      "comments": 307,
+      "hn_id": 50663089,
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "key": "5c4a0c9c601d",
+      "gained": 0,
+      "score": 32.5
+    },
+    {
+      "source": "lobsters",
+      "repo": "",
+      "url": "http://www.linux-magazine.com/Online/Features/Taking-Email-Back",
+      "title": "Taking Email Back",
+      "desc": "",
+      "points": 89,
+      "comments": 47,
+      "sources": [
+        "lobsters"
+      ],
+      "key": "caf4b04059a4",
+      "score": 32.5
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "desc": "",
+      "points": 149,
+      "comments": 17,
+      "hn_id": 50632052,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "bbf1652f75bc",
+      "score": 29.3
+    },
+    {
+      "source": "lobsters",
+      "repo": "",
+      "url": "https://roboticoverlords.org/tinyhat",
+      "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
+      "desc": "<p>Tiny Hat uses only around 100MB of RAM after booting, and can be booted from a &gt;= 1GB memory stick. It comes with a few small games, an easy way to install and run more games and several example programs for getting into retro game development. It also uses a modern stack of libraries, with dwl / Wayland, SDL3 and GTK4.</p>\n<p>One possible use is to buy a cheap x86 machine for younger member",
+      "points": 53,
+      "comments": 8,
+      "sources": [
+        "lobsters"
+      ],
+      "key": "bab050f8a01e",
+      "score": 28.2
+    },
+    {
+      "source": "github-trending-daily",
+      "repo": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "lang": "Shell",
+      "stars": 0,
+      "gained": 907,
+      "sources": [
+        "github-trending-daily"
+      ],
+      "key": "710692404f38",
+      "score": 27.5
+    },
+    {
+      "source": "lobsters",
+      "repo": "",
+      "url": "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/",
+      "title": "Garage v2.6.0 released with web admin, v1.x EoL & other news",
+      "desc": "",
+      "points": 63,
+      "comments": 4,
+      "sources": [
+        "lobsters"
+      ],
+      "key": "dc8ed3dc3a72",
+      "score": 24.1
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://fleetlayer.ai/",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "desc": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.)Running so many different accounts meant that I couldn&#x27;t use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to access them. It&#x27;s a pain to keep sign",
+      "points": 8,
+      "comments": 4,
+      "hn_id": 50675831,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "3cb41f56c039",
+      "score": 15.6
+    },
+    {
+      "source": "lobsters",
+      "repo": "",
+      "url": "https://www.buildyourownpaint.com/en",
+      "title": "Build your own Paint",
+      "desc": "",
+      "points": 25,
+      "comments": 4,
+      "sources": [
+        "lobsters"
+      ],
+      "key": "2fda30f504a9",
+      "score": 11.6
+    },
+    {
+      "source": "lobsters",
+      "repo": "",
+      "url": "https://www.draketo.de/software/curb-ai-impact",
+      "title": "Curb impacts of AI on programming to maintain EU sovereignty",
+      "desc": "",
+      "points": 10,
+      "comments": 7,
+      "sources": [
+        "lobsters"
+      ],
+      "key": "ec8dcd02d1c2",
+      "score": 5.3
+    },
+    {
+      "source": "hackernews",
+      "repo": "",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "desc": "",
+      "points": 10,
+      "comments": 1,
+      "hn_id": 50675878,
+      "sources": [
+        "hackernews"
+      ],
+      "key": "f0cb894d9c4a",
+      "score": 2.9
+    }
+  ]
+}

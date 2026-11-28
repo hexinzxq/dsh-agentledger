@@ -134,7 +134,7 @@
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 62.5,
       "sources": [
         "github-trending-daily"
@@ -795,7 +795,7 @@
       "repo": "meta/astryx",
       "url": "https://github.com/meta/astryx",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 62.5,
       "sources": [
         "github-trending-weekly"
@@ -1026,7 +1026,7 @@
       "repo": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 67.5,
       "sources": [
         "github-trending-weekly"
@@ -1036,7 +1036,7 @@
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 67.5,
       "sources": [
         "github-trending-weekly"
@@ -1077,7 +1077,7 @@
       "repo": "backnotprop/plannotator",
       "url": "https://github.com/backnotprop/plannotator",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 65.0,
       "sources": [
         "github-trending-weekly"
@@ -1097,7 +1097,7 @@
       "repo": "GoogleChrome/modern-web-guidance-src",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 62.5,
       "sources": [
         "github-trending-weekly"
@@ -1117,7 +1117,7 @@
       "repo": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 62.5,
       "sources": [
         "github-trending-weekly"
@@ -1157,7 +1157,7 @@
       "repo": "we-promise/sure",
       "url": "https://github.com/we-promise/sure",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 60.0,
       "sources": [
         "github-trending-weekly"
@@ -1408,7 +1408,7 @@
       "repo": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 70.0,
       "sources": [
         "github-trending-daily",
@@ -1419,7 +1419,7 @@
       "repo": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 70.0,
       "sources": [
         "github-trending-weekly"
@@ -1429,7 +1429,7 @@
       "repo": "dream-num/univer",
       "url": "https://github.com/dream-num/univer",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 67.5,
       "sources": [
         "github-trending-weekly"
@@ -1439,7 +1439,7 @@
       "repo": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 67.5,
       "sources": [
         "github-trending-daily"
@@ -1449,7 +1449,7 @@
       "repo": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 65.0,
       "sources": [
         "github-trending-daily",
@@ -1460,7 +1460,7 @@
       "repo": "ag-ui-protocol/ag-ui",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 65.0,
       "sources": [
         "github-trending-weekly"
@@ -1470,7 +1470,7 @@
       "repo": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 65.0,
       "sources": [
         "github-trending-daily"
@@ -1480,7 +1480,7 @@
       "repo": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 65.0,
       "sources": [
         "github-trending-daily"
@@ -1490,7 +1490,7 @@
       "repo": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 62.5,
       "sources": [
         "github-trending-daily"
@@ -1500,7 +1500,7 @@
       "repo": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 62.5,
       "sources": [
         "github-trending-daily"
@@ -1510,7 +1510,7 @@
       "repo": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 62.5,
       "sources": [
         "github-trending-daily"
@@ -1520,7 +1520,7 @@
       "repo": "toeverything/AFFiNE",
       "url": "https://github.com/toeverything/AFFiNE",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 62.5,
       "sources": [
         "github-trending-daily"
@@ -1530,8 +1530,8 @@
       "repo": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
-      "best_score": 62.5,
+      "last_seen": "2026-11-28",
+      "best_score": 65.0,
       "sources": [
         "github-trending-daily"
       ]
@@ -1540,7 +1540,7 @@
       "repo": "pookjw/HermesEnabler",
       "url": "https://github.com/pookjw/HermesEnabler",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 60.0,
       "sources": [
         "github-trending-weekly"
@@ -1550,7 +1550,7 @@
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 60.0,
       "sources": [
         "github-trending-daily"
@@ -1560,7 +1560,7 @@
       "repo": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 60.0,
       "sources": [
         "github-trending-daily"
@@ -1570,7 +1570,7 @@
       "repo": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 55.5,
       "sources": [
         "github-trending-daily"
@@ -1580,7 +1580,7 @@
       "repo": "nginx/nginx",
       "url": "https://github.com/nginx/nginx",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 48.8,
       "sources": [
         "github-trending-daily"
@@ -1801,7 +1801,7 @@
       "repo": "mjmirza/app-store-compliance",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-28",
       "best_score": 27.5,
       "sources": [
         "github-trending-daily"
@@ -1856,6 +1856,248 @@
       "sources": [
         "hackernews"
       ]
+    },
+    "3329deec6f05": {
+      "repo": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 62.5,
+      "sources": [
+        "github-trending-weekly"
+      ]
+    },
+    "ebd40ce83ea2": {
+      "repo": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 62.5,
+      "sources": [
+        "github-trending-weekly"
+      ]
+    },
+    "499e7279d477": {
+      "repo": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+      "url": "https://bouncemarket.minhanhday.com/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 37.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "6814e964dd68": {
+      "repo": "Show HN: Analysis of Hacker News predictions since 2008",
+      "url": "https://hnpredictions.com/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 37.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "8dba89f4b18b": {
+      "repo": "Show HN: DragDropMath – Learn math by feel",
+      "url": "https://dragdropmath.com/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 37.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "61168f7dba34": {
+      "repo": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 35.0,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "95692f6294d9": {
+      "repo": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "5e37abf8f45e": {
+      "repo": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "url": "https://sessiongraph.ai/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "44e584d73113": {
+      "repo": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "url": "https://github.com/skeeto/prospero",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "73d69fd6d8ad": {
+      "repo": "Claude sabotaging ML research tasks?",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "dd57d49e5746": {
+      "repo": "\"What's Claude's fursona?\" and other questions",
+      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "906ccc2e21c9": {
+      "repo": "Cyberpunk Television Shows",
+      "url": "https://shellzine.net/cyberpunk-television/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "b39aca2571fd": {
+      "repo": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ]
+    },
+    "9d34331f00b3": {
+      "repo": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "6a3a1d56f294": {
+      "repo": "US Air Force's cloud computing platform hacked",
+      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "5c4a0c9c601d": {
+      "repo": "The need for a formally verifiable mainstream programming language",
+      "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ]
+    },
+    "caf4b04059a4": {
+      "repo": "Taking Email Back",
+      "url": "http://www.linux-magazine.com/Online/Features/Taking-Email-Back",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 32.5,
+      "sources": [
+        "lobsters"
+      ]
+    },
+    "bbf1652f75bc": {
+      "repo": "Loom seamlessly combines weaving, knitting and braiding",
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 29.3,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "bab050f8a01e": {
+      "repo": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
+      "url": "https://roboticoverlords.org/tinyhat",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 28.2,
+      "sources": [
+        "lobsters"
+      ]
+    },
+    "dc8ed3dc3a72": {
+      "repo": "Garage v2.6.0 released with web admin, v1.x EoL & other news",
+      "url": "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 24.1,
+      "sources": [
+        "lobsters"
+      ]
+    },
+    "3cb41f56c039": {
+      "repo": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 15.6,
+      "sources": [
+        "hackernews"
+      ]
+    },
+    "2fda30f504a9": {
+      "repo": "Build your own Paint",
+      "url": "https://www.buildyourownpaint.com/en",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 11.6,
+      "sources": [
+        "lobsters"
+      ]
+    },
+    "ec8dcd02d1c2": {
+      "repo": "Curb impacts of AI on programming to maintain EU sovereignty",
+      "url": "https://www.draketo.de/software/curb-ai-impact",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 5.3,
+      "sources": [
+        "lobsters"
+      ]
+    },
+    "f0cb894d9c4a": {
+      "repo": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "best_score": 2.9,
+      "sources": [
+        "hackernews"
+      ]
     }
   },
   "picks": [
@@ -1882,6 +2124,12 @@
       "repo": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "angle": "不上浏览器、不连页面、不联网：只吃你已经导出好的 Chrome performance trace 文件，命令行一秒给出「多长、主线程忙多久、script/style/layout/paint 各多少、哪些任务超过 50ms」。chrome-devtools-mcp 是把 DevTools 交给 agent 去开浏览器；我们做的是同事发来一个 120MB 的 profile.json 时，先告诉你值不值得打开 DevTools"
+    },
+    {
+      "date": "2026-11-28",
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "angle": "只想在 agent 动手之前，把那份 plan.md 逐段过一遍、在每段上留一句意见、拿回一段能贴给 agent 的反馈：单文件 markdown 进，一个本地单页出，笔记存在本机，不登录、不上传、不接模型。plannotator 是把 plan / 代码 / 团队讨论都装进一个工作区；我们只做「审一份计划」这一件事"
     }
   ]
 }
